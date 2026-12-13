@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Tur Rehberim",
+    "slug": "tur-rehberim",
+    "scheme": "turrehberim",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.turrehberim.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Rehber anlatımını turistlere canlı yayınlamak için mikrofon erişimi gerekir.",
+        "NSLocationWhenInUseUsageDescription": "Bulunduğunuz yerin hava durumu ve tarihi bilgilerini göstermek için konumunuz kullanılır.",
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "package": "com.turrehberim.app",
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "BLUETOOTH_CONNECT",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Bulunduğunuz yerin hava durumu ve tarihi bilgilerini göstermek için konumunuz kullanılır."
+        }
+      ],
+      "@livekit/react-native-expo-plugin",
+      "@config-plugins/react-native-webrtc"
+    ]
+  }
+}

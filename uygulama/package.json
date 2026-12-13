@@ -1,0 +1,15 @@
+{
+  "name": "tur-rehberim-uygulama",
+  "version": "0.11.0",
+  "private": true,
+  "description": "Tur Rehberim telefon uygulaması (iOS). Web arayüzünü Capacitor ile uygulama olarak paketler.",
+  "scripts": {
+    "hazirla": "node scripts/hazirla.js",
+    "ios": "node scripts/hazirla.js && npx cap sync ios && npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0"
+  }
+}

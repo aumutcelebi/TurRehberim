@@ -1,0 +1,9 @@
+{
+  "appId": "com.turrehberim.app",
+  "appName": "Tur Rehberim",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#12265a"
+  }
+}

@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+.araclar/
+server/data/
+server/.public-url
+*.log
+*.pem
+*.key
+*.p12
+*.mobileprovision
